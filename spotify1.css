@@ -1,0 +1,146 @@
+   /* ================== BODY CENTER ================== */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: Arial, sans-serif;
+    }
+
+    /* ================== MAIN CARD ================== */
+    .main {
+      width: 430px;
+      background-color: #ffffff;
+      padding: 1.5em;
+      border-radius: 22px;
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+      animation: fadeScale 0.8s ease;
+      transition: 0.4s ease;
+    }
+
+    .main:hover {
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    @keyframes fadeScale {
+      from {
+        opacity: 0;
+        transform: scale(0.85) translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    /* ================== HEADER ================== */
+    .currentplaying {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1em;
+    }
+
+    .spotify {
+      width: 50px;
+      height: 50px;
+      margin-right: 0.6em;
+    }
+
+    .heading {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #111;
+    }
+
+    /* ================== SONG ROW ================== */
+    .loader {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8em;
+      margin-bottom: 0.7em;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .loader:hover {
+      background-color: #f1f1f1;
+      transform: scale(1.03);
+    }
+
+    /* ================== SONG INFO ================== */
+    .song {
+      flex: 1;
+    }
+
+    .song .name {
+      font-weight: bold;
+      font-size: 0.95em;
+      color: #000;
+      margin: 0;
+    }
+
+    .artist {
+      font-size: 0.7em;
+      color: #555;
+      margin: 0;
+    }
+
+    /* ================== ALBUM COVER ================== */
+    .albumcover {
+      width: 42px;
+      height: 42px;
+      background-color: #e5e5e5;
+      border-radius: 8px;
+      margin: 0 0.7em;
+    }
+
+    /* ================== EQUALIZER ================== */
+    .loading {
+      display: flex;
+      align-items: center;
+    }
+
+    .load {
+      width: 3px;
+      height: 30px;
+      background-color: limegreen;
+      margin: 0 2px;
+      border-radius: 5px;
+      animation: move 1s infinite ease-in-out;
+    }
+
+    .load:nth-child(1) { animation-delay: 0.1s; }
+    .load:nth-child(2) { animation-delay: 0.3s; }
+    .load:nth-child(3) { animation-delay: 0.5s; }
+    .load:nth-child(4) { animation-delay: 0.7s; }
+
+    @keyframes move {
+      0% { height: 5px; }
+      50% { height: 30px; }
+      100% { height: 5px; }
+    }
+
+    /* ================== PLAY ICON ================== */
+    .play {
+      width: 0;
+      height: 0;
+      border-left: 16px solid black;
+      border-top: 10px solid transparent;
+      border-bottom: 10px solid transparent;
+      transition: 0.3s ease;
+    }
+
+    .loader:hover .play {
+      border-left-color: limegreen;
+      transform: scale(1.2);
+    }
+
+    /* ================== ACTIVE SONG ================== */
+    .active {
+      border-left: 5px solid limegreen;
+      background-color: #f6fff9;
+    }

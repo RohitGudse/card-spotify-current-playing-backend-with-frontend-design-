@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./spotify2.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="currentplaying">
+            <svg class="soundcloud" viewBox="0 0 640 512" fill="#ff8800">
+                <path
+                    d="M316.8 96c-48.6 0-92.8 17.3-127.5 46.1C175.6 118.2 150.3 104 121.6 104c-52.9 0-96 43.1-96 96 0 44.6 30.8 81.8 72.3 92.2L98 336h352c53 0 96-43 96-96s-43-96-96-96c-13.8 0-27 3-39 8.4C389.6 118.5 355.4 96 316.8 96z" />
+            </svg>
+            <p class="heading">Currently Playing</p>
+        </div>
+
+        <!-- SONG 1 -->
+        <div class="loader active">
+            <div class="song">
+                <p class="name">Time in a Bottle</p>
+                <p class="artist">Jim Croce</p>
+            </div>
+            <div class="albumcover"></div>
+            <div class="loading">
+                <div class="load"></div>
+                <div class="load"></div>
+                <div class="load"></div>
+                <div class="load"></div>
+            </div>
+        </div>
+
+        <!-- SONG 2 -->
+        <div class="loader">
+            <div class="song">
+                <p class="name">My Way</p>
+                <p class="artist">Frank Sinatra</p>
+            </div>
+            <div class="albumcover"></div>
+            <div class="play"></div>
+        </div>
+
+        <!-- SONG 3 -->
+        <div class="loader">
+            <div class="song">
+                <p class="name">Lemon Tree</p>
+                <p class="artist">Fools Garden</p>
+            </div>
+            <div class="albumcover"></div>
+            <div class="play"></div>
+        </div>
+    </div>
+</body>
+
+<script src="./spotify2.js"></script>
+
+</html>
